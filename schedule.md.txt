@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: schedule.md
+permalink: /schedule/index.md
+---

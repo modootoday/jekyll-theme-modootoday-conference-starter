@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: opening-talk.md
+permalink: /sessions/opening-talk/index.md
+---

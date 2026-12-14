@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: first-site-workshop.md
+permalink: /sessions/first-site-workshop/index.md
+---

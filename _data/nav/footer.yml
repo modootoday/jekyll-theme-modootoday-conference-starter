@@ -1,0 +1,8 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Conference
+    items:
+      - {title: Schedule, url: /schedule/}
+      - {title: Opening talk, url: /sessions/opening-talk/}
+      - {title: Venue, url: /venue/}
+copyright: © Example Conf
