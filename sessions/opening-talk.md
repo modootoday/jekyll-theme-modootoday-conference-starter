@@ -15,3 +15,5 @@ tickets: {url: "https://example.com/tickets", price: 0, currency: KRW}
 Thirty minutes on what makes a page worth finishing, then ten minutes of questions.
 
 **Admission:** free with a conference ticket. The talk is also streamed.
+
+[View talk slides](../slides.md)
