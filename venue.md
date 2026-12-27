@@ -14,7 +14,7 @@ sources:
 
 ## Transit and floor map
 
-![Example Conf venue and transit map showing City Hall Station Exit 5 elevator, Lines 1 and 2, City Hall bus stop, step-free route to Hall A, and the interior floor plan with Track A, Track B, Workshop Lab, Quiet Room and Main Lobby]({{ "/assets/images/venue-transit-map.svg" | relative_url }}){: width="960" height="520"}
+![Example Conf venue and transit map showing City Hall Station Exit 5 elevator, Lines 1 and 2, City Hall bus stop, step-free route to Hall A, and the interior floor plan with Track A, Track B, Workshop Lab, Quiet Room and Main Lobby](../assets/images/venue-transit-map.svg)
 
 *Figure 1: Step-free approach from City Hall Station (Exit 5 lift) to Hall A, alongside the single-level floor layout.*
 
