@@ -1,0 +1,9 @@
+---
+layout: tdmrep
+permalink: /.well-known/tdmrep.json
+sitemap: false
+rules:
+  - location: /
+    tdm-reservation: 1
+    tdm-policy: https://example.com/tdm-policy
+---

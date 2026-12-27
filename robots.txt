@@ -1,0 +1,10 @@
+---
+layout: robots
+sitemap: false
+ai: block-training
+content_signal:
+  ai_train: "no"
+  search: "yes"
+  ai_input: "yes"
+sitemaps: [/sitemap.xml]
+---

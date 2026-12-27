@@ -3,6 +3,12 @@ columns:
   - title: Conference
     items:
       - {title: Schedule, url: /schedule/}
-      - {title: Opening talk, url: /sessions/opening-talk/}
+      - {title: Speakers, url: /speakers/}
       - {title: Venue, url: /venue/}
-copyright: © Example Conf
+      - {title: Slides, url: /slides/}
+  - title: Attend
+    items:
+      - {title: CFP & Registration, url: /cfp/}
+      - {title: Accessibility, url: /accessibility/}
+      - {title: Code of Conduct, url: /code-of-conduct/}
+copyright: © 2027 Example Conf
