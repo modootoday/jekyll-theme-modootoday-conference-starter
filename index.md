@@ -14,6 +14,11 @@ hero:
   actions:
     - {label: See the schedule, url: /schedule/}
     - {label: Find the venue, url: /venue/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Example Conf summit schedule showing morning Track A and B talks and afternoon workshops"
+    width: 960
+    height: 540
 ---
 ## What to expect
 
